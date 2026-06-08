@@ -1,0 +1,14 @@
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\bin\Debug\net8.0\sortowanie-kubelkowe.exe
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\bin\Debug\net8.0\sortowanie-kubelkowe.deps.json
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\bin\Debug\net8.0\sortowanie-kubelkowe.runtimeconfig.json
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\bin\Debug\net8.0\sortowanie-kubelkowe.dll
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\bin\Debug\net8.0\sortowanie-kubelkowe.pdb
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\obj\Debug\net8.0\sortowanie-kubelkowe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\obj\Debug\net8.0\sortowanie-kubelkowe.AssemblyInfoInputs.cache
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\obj\Debug\net8.0\sortowanie-kubelkowe.AssemblyInfo.cs
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\obj\Debug\net8.0\sortowanie-kubelkowe.csproj.CoreCompileInputs.cache
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\obj\Debug\net8.0\sortowanie-kubelkowe.dll
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\obj\Debug\net8.0\refint\sortowanie-kubelkowe.dll
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\obj\Debug\net8.0\sortowanie-kubelkowe.pdb
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\obj\Debug\net8.0\sortowanie-kubelkowe.genruntimeconfig.cache
+C:\Users\beneush\RiderProjects\sortowanie-kubelkowe\sortowanie-kubelkowe\obj\Debug\net8.0\ref\sortowanie-kubelkowe.dll
